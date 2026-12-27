@@ -1,4 +1,6 @@
-# Quest Tuner — v0.1 developer preview
+# Quest Tuner — v0.2 custom-experience developer preview
+
+**Focus:** Society and Places only. See [shared XR policy and integration plan](docs/EXPERIENCES.md). The desktop ADB tool is retained for controlled experiments; the default strategy is app-owned rendering, not global overrides.
 
 An original PC-side standalone optimizer for Meta Quest 3S, plus a dependency-free WebXR adaptive quality library for VR projects such as Society and Places. No code, artwork or profiles from QGO. **Not a headset APK, not a proven performance boost, and not a production release.**
 
